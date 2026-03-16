@@ -35,8 +35,9 @@
             opacity: 0;
             transform: scale(0.8) translateX(100px);
             transition: all 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55);
-            padding: 40px;
+            padding: 30px;
             background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            overflow-y: auto;
         }
 
         .slide.active {
@@ -50,28 +51,28 @@
         }
 
         h1 {
-            font-size: 3.5em;
-            margin-bottom: 20px;
+            font-size: 2.8em;
+            margin-bottom: 10px;
             text-align: center;
             background: linear-gradient(45deg, #e94560, #ff6b6b);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
-            text-shadow: 0 0 30px rgba(233, 69, 96, 0.3);
         }
 
         h2 {
-            font-size: 2.5em;
-            margin-bottom: 30px;
+            font-size: 1.8em;
+            margin-bottom: 15px;
             color: #e94560;
+            text-align: center;
         }
 
         .image-container {
-            max-width: 600px;
-            max-height: 400px;
-            border-radius: 20px;
+            max-width: 450px;
+            max-height: 300px;
+            border-radius: 15px;
             overflow: hidden;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
-            margin-bottom: 30px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+            margin-bottom: 15px;
             border: 3px solid #e94560;
         }
 
@@ -81,86 +82,117 @@
             object-fit: cover;
         }
 
+        .two-images {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+
+        .two-images .image-container {
+            max-width: 350px;
+            max-height: 250px;
+        }
+
+        .three-images {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+
+        .three-images .image-container {
+            max-width: 280px;
+            max-height: 180px;
+        }
+
         .info-box {
             background: rgba(255,255,255,0.1);
             backdrop-filter: blur(10px);
-            padding: 30px;
-            border-radius: 15px;
-            max-width: 800px;
+            padding: 15px;
+            border-radius: 12px;
+            max-width: 600px;
             border: 1px solid rgba(255,255,255,0.2);
+            margin: 8px 0;
         }
 
         .price-tag {
             display: inline-block;
             background: #e94560;
             color: white;
-            padding: 10px 20px;
-            border-radius: 25px;
-            font-size: 1.5em;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 1.2em;
             font-weight: bold;
-            margin: 10px 0;
+            margin: 5px 0;
         }
 
         .date-tag {
             display: inline-block;
             background: #0f3460;
             color: #fff;
-            padding: 8px 16px;
-            border-radius: 20px;
-            margin: 5px;
+            padding: 5px 10px;
+            border-radius: 12px;
+            margin: 3px;
             border: 2px solid #e94560;
+            font-size: 0.85em;
         }
 
         .budget-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
-            margin-top: 20px;
+            gap: 8px;
+            margin-top: 10px;
         }
 
         .budget-item {
             background: rgba(233, 69, 96, 0.2);
-            padding: 15px;
-            border-radius: 10px;
-            border-left: 4px solid #e94560;
+            padding: 10px;
+            border-radius: 8px;
+            border-left: 3px solid #e94560;
+            font-size: 0.85em;
         }
 
         .budget-item.total {
             background: rgba(233, 69, 96, 0.4);
             grid-column: span 2;
-            font-size: 1.3em;
+            font-size: 1em;
             font-weight: bold;
         }
 
         .route-map {
             display: flex;
-            justify-content: space-around;
+            justify-content: center;
             align-items: center;
-            margin: 30px 0;
+            margin: 15px 0;
             flex-wrap: wrap;
+            gap: 8px;
         }
 
         .route-stop {
             text-align: center;
-            padding: 20px;
+            padding: 12px;
             background: rgba(255,255,255,0.1);
-            border-radius: 15px;
-            margin: 10px;
-            min-width: 150px;
+            border-radius: 10px;
+            min-width: 100px;
+            border: 2px solid #e94560;
+            font-size: 0.9em;
         }
 
         .route-arrow {
-            font-size: 2em;
+            font-size: 1.3em;
             color: #e94560;
         }
 
         .navigation {
             position: fixed;
-            bottom: 30px;
+            bottom: 15px;
             left: 50%;
             transform: translateX(-50%);
             display: flex;
-            gap: 20px;
+            gap: 12px;
             z-index: 1000;
         }
 
@@ -168,17 +200,16 @@
             background: #e94560;
             color: white;
             border: none;
-            padding: 15px 30px;
-            border-radius: 30px;
+            padding: 10px 20px;
+            border-radius: 20px;
             cursor: pointer;
-            font-size: 1.1em;
+            font-size: 0.9em;
             transition: all 0.3s;
-            box-shadow: 0 5px 20px rgba(233, 69, 96, 0.4);
         }
 
         .nav-btn:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 30px rgba(233, 69, 96, 0.6);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(233, 69, 96, 0.4);
         }
 
         .nav-btn:disabled {
@@ -188,10 +219,10 @@
 
         .slide-counter {
             position: fixed;
-            bottom: 100px;
+            bottom: 70px;
             left: 50%;
             transform: translateX(-50%);
-            font-size: 1.2em;
+            font-size: 1em;
             color: #888;
         }
 
@@ -199,17 +230,16 @@
             position: fixed;
             top: 0;
             left: 0;
-            height: 5px;
+            height: 4px;
             background: #e94560;
             transition: width 0.5s;
             z-index: 1001;
         }
 
         .speech-text {
-            font-size: 1.3em;
-            line-height: 1.8;
+            font-size: 1em;
+            line-height: 1.5;
             text-align: center;
-            max-width: 900px;
         }
 
         .highlight {
@@ -217,40 +247,50 @@
             font-weight: bold;
         }
 
-        .hotel-link {
-            display: inline-block;
-            background: #e94560;
-            color: white;
-            padding: 12px 24px;
-            border-radius: 25px;
-            text-decoration: none;
-            margin-top: 15px;
-            font-weight: bold;
-            transition: all 0.3s;
-        }
-
-        .hotel-link:hover {
-            background: #ff6b6b;
-            transform: scale(1.05);
-        }
-
         .link-box {
             background: rgba(233, 69, 96, 0.2);
             border: 2px solid #e94560;
-            padding: 15px;
-            border-radius: 10px;
-            margin-top: 15px;
+            padding: 8px;
+            border-radius: 8px;
+            margin-top: 8px;
             word-break: break-all;
+            font-size: 0.8em;
         }
 
-        .link-box a {
-            color: #e94560;
-            text-decoration: none;
+        .part-badge {
+            display: inline-block;
+            background: #e94560;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.75em;
+            margin-bottom: 8px;
+        }
+
+        .distance-badge {
+            background: #e94560;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 1.3em;
             font-weight: bold;
+            margin: 8px 0;
         }
 
-        .link-box a:hover {
-            text-decoration: underline;
+        .google-maps-img {
+            max-width: 500px;
+            border-radius: 12px;
+            border: 3px solid #e94560;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+        }
+
+        .emoji {
+            font-size: 2em;
+            margin: 8px;
+        }
+
+        .floating {
+            animation: float 3s ease-in-out infinite;
         }
 
         @keyframes float {
@@ -258,13 +298,25 @@
             50% { transform: translateY(-10px); }
         }
 
-        .floating {
-            animation: float 3s ease-in-out infinite;
+        ul {
+            text-align: left;
+            margin-left: 15px;
+            line-height: 1.6;
+            font-size: 0.9em;
         }
 
-        .emoji {
-            font-size: 3em;
-            margin: 20px;
+        .car-specs {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin-top: 10px;
+            font-size: 0.85em;
+        }
+
+        .car-spec-item {
+            background: rgba(255,255,255,0.1);
+            padding: 8px;
+            border-radius: 6px;
         }
     </style>
 <base target="_blank">
@@ -273,232 +325,233 @@
     <div class="progress-bar" id="progressBar"></div>
 
     <div class="presentation-container">
-        <!-- Slide 1: Title -->
+
+        <!-- SLIDE 1: Title -->
         <div class="slide active" id="slide1">
+            <span class="part-badge">MY PART - Stop 1</span>
             <div class="emoji floating">🚗</div>
             <h1>U.S. Road Trip 2026</h1>
-            <h2>California Adventure</h2>
+            <h2>California Dream Adventure</h2>
             <div class="info-box">
-                <p style="font-size: 1.5em; text-align: center;">
-                    <span class="date-tag">April 13-18, 2026</span>
-                    <span class="date-tag">5 Days</span>
-                    <span class="date-tag">300 Miles</span>
+                <p style="font-size: 1.1em; text-align: center;">
+                    <span class="date-tag">April 13-19, 2026</span>
+                    <span class="date-tag">6 Days</span>
+                    <span class="date-tag">708 Miles</span>
                 </p>
-                <p style="text-align: center; margin-top: 20px; font-size: 1.2em;">
-                    Universal Studios → Santa Monica → San Diego → Disneyland
+                <p style="text-align: center; margin-top: 10px; font-size: 0.95em;">
+                    Universal Studios → Santa Monica → San Diego → Disneyland → San Francisco
                 </p>
             </div>
         </div>
 
-        <!-- Slide 2: Route Overview -->
+        <!-- SLIDE 2: Introduction + Trajet -->
         <div class="slide" id="slide2">
-            <h2>🗺️ Our Route</h2>
-            <div class="route-map">
-                <div class="route-stop">
-                    <div style="font-size: 2em;">🎬</div>
-                    <div><strong>Universal Studios</strong></div>
-                    <div style="font-size: 0.9em; color: #aaa;">Hollywood</div>
-                </div>
-                <div class="route-arrow">→</div>
-                <div class="route-stop">
-                    <div style="font-size: 2em;">🎡</div>
-                    <div><strong>Santa Monica</strong></div>
-                    <div style="font-size: 0.9em; color: #aaa;">82 miles</div>
-                </div>
-                <div class="route-arrow">→</div>
-                <div class="route-stop">
-                    <div style="font-size: 2em;">🦁</div>
-                    <div><strong>San Diego Zoo</strong></div>
-                    <div style="font-size: 0.9em; color: #aaa;">135 miles</div>
-                </div>
-                <div class="route-arrow">→</div>
-                <div class="route-stop">
-                    <div style="font-size: 2em;">🏰</div>
-                    <div><strong>Disneyland</strong></div>
-                    <div style="font-size: 0.9em; color: #aaa;">95 miles</div>
-                </div>
-            </div>
+            <span class="part-badge">FRIEND'S PART - Introduction</span>
+            <h2>🗺️ Our Route on Google Maps</h2>
+            <img src="/mnt/kimi/upload/IMG_3334.JPG" alt="Google Maps Route" class="google-maps-img">
+            <div class="distance-badge">Total: 708 Miles</div>
             <div class="info-box">
-                <p style="text-align: center; font-size: 1.2em;">
-                    Total Distance: <span class="highlight">300 miles</span> | 
-                    Car Rental: <span class="highlight">Toyota RAV4 ($237.15)</span>
-                </p>
+                <p style="font-size: 0.9em;"><strong>Highway 1 - Pacific Coast Highway</strong></p>
+                <p style="font-size: 0.85em;">The most scenic road in California!</p>
             </div>
         </div>
 
-        <!-- Slide 3: Universal Studios Hotel -->
+        <!-- SLIDE 3: Toyota RAV4 -->
         <div class="slide" id="slide3">
-            <h2>🎬 Stop 1: Universal Studios</h2>
-            <div class="image-container">
-                <img src="/mnt/kimi/upload/IMG_3329.JPG" alt="Agoda Hotel Booking">
+            <span class="part-badge">FRIEND'S PART - Our Car</span>
+            <h2>🚙 Our Car: Toyota RAV4</h2>
+            <div class="two-images">
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/di-sitebuilder-assets.dealerinspire.com/8f742fbf6fc8e5f9fdeae795e717819706071f06.png" alt="Toyota RAV4 White">
+                </div>
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/res.cloudinary.com/4748ed6d2dd508d13261d8477c29ab91be2c7827.JPG" alt="Toyota RAV4 Adventure">
+                </div>
             </div>
             <div class="info-box">
-                <p><strong>Location:</strong> Hollywood, Universal City, California</p>
-                <p><strong>Hotel:</strong> Two Queen Beds Room</p>
-                <p><strong>Date:</strong> April 13-14, 2026</p>
-                <div class="price-tag">$174.14</div>
-                <p style="margin-top: 10px; font-size: 0.9em; color: #aaa;">
-                    26 m² room with private bathroom, free WiFi, breakfast included
-                </p>
-                <div class="link-box">
-                    🔗 <strong>Hotel Link:</strong><br>
-                    <a href="https://www.agoda.com" target="_blank">https://www.agoda.com</a>
+                <div class="car-specs">
+                    <div class="car-spec-item"><strong>Model:</strong> Toyota RAV4 2026</div>
+                    <div class="car-spec-item"><strong>Type:</strong> SUV</div>
+                    <div class="car-spec-item"><strong>Price:</strong> $237.15</div>
+                    <div class="car-spec-item"><strong>Perfect for:</strong> 708 miles!</div>
                 </div>
             </div>
         </div>
 
-        <!-- Slide 4: Santa Monica Plan -->
+        <!-- SLIDE 4: Highway 1 -->
         <div class="slide" id="slide4">
-            <h2>🌊 Stop 2: Santa Monica (2 Days)</h2>
-            <div class="image-container">
-                <img src="/mnt/kimi/upload/IMG_3325.JPG" alt="Samesun Ocean Beach Hotel">
+            <span class="part-badge">FRIEND'S PART - The Road</span>
+            <h2>🛣️ Highway 1 - Big Sur</h2>
+            <div class="two-images">
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/drupal-prod.visitcalifornia.com/99bacd91caae1260dfb4eec48145e4cfa02ec8d9.webp" alt="Highway 1 Coast">
+                </div>
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/drupal-prod.visitcalifornia.com/a0396c6b81f035fbb81b7cc3e597c2a19a73360f.webp" alt="Bixby Bridge Big Sur">
+                </div>
             </div>
             <div class="info-box">
-                <p><strong>April 14-16, 2026</strong></p>
-                <p><strong>Hotel:</strong> Samesun Ocean Beach Hotel & Hostel</p>
-                <div class="price-tag">$221.73</div>
-                <p style="margin-top: 15px;"><strong>Activities:</strong></p>
-                <ul style="margin-left: 20px; line-height: 1.8;">
-                    <li>Day 1: Beach (Free)</li>
-                    <li>Day 2: Pacific Park, Tongva Park, Santa Monica Place</li>
-                </ul>
-                <p style="margin-top: 10px;"><strong>Transportation:</strong> Vans ($100)</p>
-                <div class="link-box">
-                    🔗 <strong>Hotel Link:</strong><br>
-                    <a href="https://www.booking.com/hotel/us/samesun-ocean-beach.html" target="_blank">https://www.booking.com/hotel/us/samesun-ocean-beach.html</a>
-                </div>
+                <p style="font-size: 0.9em;">World-famous scenic drive along the Pacific Ocean!</p>
             </div>
         </div>
 
-        <!-- Slide 5: San Diego Zoo -->
+        <!-- SLIDE 5: Stop 1 - Universal Studios -->
         <div class="slide" id="slide5">
-            <h2>🦁 Stop 3: San Diego Zoo</h2>
-            <div class="image-container">
-                <img src="/mnt/kimi/upload/IMG_3324.JPG" alt="San Diego Zoo Ticket">
+            <span class="part-badge">MY PART - Stop 1</span>
+            <h2>🎬 Stop 1: Universal Studios Hollywood</h2>
+            <div class="two-images">
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/media.universalparksusa.com/c36b018f0c54eae0eff4c948e36df69ededf1239.jpg" alt="Universal Globe">
+                </div>
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/blog.discoveruniversal.com/44b645451eece7e36e056943e0dc7dd66d987b42.jpg" alt="Hogwarts Castle">
+                </div>
             </div>
             <div class="info-box">
-                <p><strong>Date:</strong> April 16, 2026 (Thursday)</p>
-                <p><strong>Time:</strong> 9:00 AM - 5:00 PM</p>
-                <p><strong>Location:</strong> 2920 Zoo Dr, San Diego, CA</p>
-                <div class="price-tag">$156.72</div>
-                <p style="margin-top: 10px; font-size: 0.9em; color: #aaa;">
-                    2 Adults × $67.39 + taxes | Free cancellation before April 15, 2026
-                </p>
+                <p style="font-size: 0.9em;"><strong>Date:</strong> April 13-14, 2026</p>
+                <p style="font-size: 0.9em;"><strong>Hotel:</strong> Two Queen Beds Room</p>
+                <div class="price-tag">$174.14</div>
+                <div class="link-box">🔗 Source: Agoda.com</div>
             </div>
         </div>
 
-        <!-- Slide 6: San Diego Hotel -->
+        <!-- SLIDE 6: Stop 2 - Santa Monica -->
         <div class="slide" id="slide6">
-            <h2>🏨 San Diego Accommodation</h2>
-            <div class="image-container">
-                <img src="/mnt/kimi/upload/IMG_3323.JPG" alt="Trip.com Tickets">
+            <span class="part-badge">FRIEND'S PART - Stop 2</span>
+            <h2>🌊 Stop 2: Santa Monica</h2>
+            <div class="two-images">
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/images.squarespace-cdn.com/dfc486fda2e2a9f48d6d8df73976faa901776744.jpg" alt="Santa Monica Pier">
+                </div>
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/pacpark.com/10e5e036fe7a26b21175643bb652aa646afd503b.jpg" alt="Santa Monica Sunset">
+                </div>
             </div>
             <div class="info-box">
-                <p><strong>Date:</strong> April 16-17, 2026</p>
-                <p><strong>Hotel:</strong> San Diego Downtown Hotel</p>
-                <div class="price-tag">$66.00</div>
-                <p style="margin-top: 15px;"><strong>Food Budget:</strong> $40</p>
-                <div class="link-box">
-                    🔗 <strong>Hotel Link:</strong><br>
-                    <a href="https://us.trip.com" target="_blank">https://us.trip.com</a>
-                </div>
+                <p style="font-size: 0.9em;"><strong>Date:</strong> April 14-16, 2026 (2 Days)</p>
+                <p style="font-size: 0.9em;"><strong>Hotel:</strong> Samesun Ocean Beach</p>
+                <div class="price-tag">$221.73</div>
+                <div class="link-box">🔗 Source: Booking.com</div>
             </div>
         </div>
 
-        <!-- Slide 7: Disneyland Tickets -->
+        <!-- SLIDE 7: Stop 3 - San Diego Zoo -->
         <div class="slide" id="slide7">
-            <h2>🏰 Stop 4: Disneyland</h2>
-            <div class="image-container">
-                <img src="/mnt/kimi/upload/IMG_3327.JPG" alt="Disneyland Tickets">
-            </div>
-            <div class="info-box">
-                <p><strong>Location:</strong> Los Angeles, Anaheim, California</p>
-                <p><strong>Date:</strong> April 17-18, 2026</p>
-                <p><strong>Ticket Type:</strong> 3-Day Ticket with Lightning Lane</p>
-                <div class="price-tag">$366.20</div>
-                <p style="margin-top: 10px;">Alternative: 1 Day Single Park - Tier 2: <strong>$129.10</strong></p>
-            </div>
-        </div>
-
-        <!-- Slide 8: Disneyland Hotel -->
-        <div class="slide" id="slide8">
-            <h2>🏨 Disneyland Hotel</h2>
-            <div class="image-container">
-                <img src="/mnt/kimi/upload/IMG_3328.JPG" alt="Eden Roc Inn">
-            </div>
-            <div class="info-box">
-                <p><strong>Hotel:</strong> Eden Roc Inn & Suites near the Maingate</p>
-                <p><strong>Type:</strong> Motel ⭐⭐</p>
-                <p><strong>Rating:</strong> 8.4/10 (Fantastic - 47 reviews)</p>
-                <p><strong>Date:</strong> April 17-18, 2026</p>
-                <div class="price-tag">$198.51</div>
-                <p style="margin-top: 10px;"><strong>Food Budget:</strong> $100</p>
-                <div class="link-box">
-                    🔗 <strong>Hotel Link:</strong><br>
-                    <a href="https://www.agoda.com/eden-roc-inn-suites-near-the-maingate/hotel/anaheim-ca-us.html" target="_blank">https://www.agoda.com/eden-roc-inn-suites-near-the-maingate/hotel/anaheim-ca-us.html</a>
+            <span class="part-badge">MY PART - Stop 3</span>
+            <h2>🦁 Stop 3: San Diego Zoo</h2>
+            <div class="two-images">
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/c8.alamy.com/4e09260ff7982fc8b1368b0a36952e04d64d0504.jpg" alt="San Diego Zoo Entrance">
+                </div>
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/zoo.sandiegozoo.org/f7f95f149b9b455113757c7b356e4362a1f122b7.jpg" alt="San Diego Zoo Pandas">
                 </div>
             </div>
+            <div class="info-box">
+                <p style="font-size: 0.9em;"><strong>Date:</strong> April 16, 2026</p>
+                <p style="font-size: 0.9em;"><strong>Location:</strong> 2920 Zoo Dr, San Diego</p>
+                <div class="price-tag">$156.72</div>
+                <div class="link-box">🔗 Source: Official Website</div>
+            </div>
         </div>
 
-        <!-- Slide 9: Food & Dining -->
+        <!-- SLIDE 8: Stop 4 - Disneyland -->
+        <div class="slide" id="slide8">
+            <span class="part-badge">FRIEND'S PART - Stop 4</span>
+            <h2>🏰 Stop 4: Disneyland Anaheim</h2>
+            <div class="two-images">
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/cdn1.parksmedia.wdprapps.disney.com/315d2a4d2125f43f82b227ac4b9f880ba6310aa5.jpg" alt="Disneyland Castle">
+                </div>
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.disneylists.com/b691794af41012c580989d2305aec721a8e9b34c.jpg" alt="Main Street USA">
+                </div>
+            </div>
+            <div class="info-box">
+                <p style="font-size: 0.9em;"><strong>Date:</strong> April 17-18, 2026</p>
+                <p style="font-size: 0.9em;"><strong>Ticket:</strong> 3-Day with Lightning Lane</p>
+                <div class="price-tag">$366.20</div>
+                <div class="link-box">🔗 Source: Official Website / Klook</div>
+            </div>
+        </div>
+
+        <!-- SLIDE 9: Stop 5 - San Francisco -->
         <div class="slide" id="slide9">
-            <h2>🍔 Food & Dining</h2>
+            <span class="part-badge">MY PART - Stop 5</span>
+            <h2>🌉 Stop 5: San Francisco</h2>
+            <div class="three-images">
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.goldengate.org/b19cba9859befaafa8db57e208409610719929eb.jpg" alt="Golden Gate Bridge Fog">
+                </div>
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/assets.milestoneinternet.com/c548b59817e740bc730ce672d23267fc23ff89e9.jpg" alt="SF Cable Cars">
+                </div>
+                <div class="image-container">
+                    <img src="/mnt/kimi/upload/IMG_3332.JPG" alt="Tilden Hotel">
+                </div>
+            </div>
+            <div class="info-box">
+                <p style="font-size: 0.9em;"><strong>Final Destination!</strong> April 18-19, 2026</p>
+                <p style="font-size: 0.9em;">🌉 Golden Gate Bridge | 🚃 Cable Cars | 🏨 Tilden Hotel</p>
+                <div class="price-tag">$102.00</div>
+                <div class="link-box">🔗 Source: Booking.com</div>
+            </div>
+        </div>
+
+        <!-- SLIDE 10: Snacks -->
+        <div class="slide" id="slide10">
+            <span class="part-badge">FRIEND'S PART - Snacks</span>
+            <h2>🍔 Food & Snacks</h2>
             <div class="image-container">
                 <img src="/mnt/kimi/upload/IMG_3326.JPG" alt="Shake Shack">
             </div>
             <div class="info-box">
-                <p><strong>Featured Restaurant:</strong> Shake Shack Del Mar</p>
-                <p>⭐ 4.4/5 (846 reviews) | Burger Restaurant</p>
-                <p style="margin-top: 15px;"><strong>Total Food Budget:</strong></p>
-                <div class="price-tag">$300.00</div>
-                <p style="margin-top: 15px; font-size: 0.9em;">
-                    <strong>Daily Breakdown:</strong><br>
-                    Breakfast: Often included | Lunch: ~$20/day | Dinner: ~$20/day
-                </p>
+                <p style="font-size: 0.9em;"><strong>Featured:</strong> Shake Shack Del Mar</p>
+                <p style="font-size: 0.9em;">⭐ 4.4/5 (846 reviews)</p>
+                <div class="price-tag">Snacks: $48.32</div>
             </div>
         </div>
 
-        <!-- Slide 10: San Francisco Option -->
-        <div class="slide" id="slide10">
-            <h2>🌉 Bonus: San Francisco</h2>
-            <div class="image-container">
-                <img src="/mnt/kimi/upload/IMG_3332.JPG" alt="Tilden Hotel">
-            </div>
-            <div class="info-box">
-                <p><strong>Hotel:</strong> Tilden Hotel</p>
-                <p><strong>Location:</strong> Union Square, San Francisco (400m from center)</p>
-                <p><strong>Rating:</strong> 6.8/10 (105 reviews)</p>
-                <div class="price-tag">$102.00</div>
-                <p style="margin-top: 10px; font-size: 0.9em; color: #aaa;">
-                    Alternative option for extended trip (26 miles from Disneyland area)
-                </p>
-                <div class="link-box">
-                    🔗 <strong>Hotel Link:</strong><br>
-                    <a href="https://www.booking.com/hotel/us/tilden.html" target="_blank">https://www.booking.com/hotel/us/tilden.html</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Slide 11: Budget Summary -->
+        <!-- SLIDE 11: Hotels -->
         <div class="slide" id="slide11">
-            <h2>💰 Budget Summary</h2>
-            <div class="info-box" style="min-width: 500px;">
+            <span class="part-badge">FRIEND'S PART - Hotels</span>
+            <h2>🏨 Our Hotels</h2>
+            <div class="info-box">
+                <p style="font-size: 0.9em;"><strong>Websites Used:</strong></p>
+                <ul style="margin-top: 8px; font-size: 0.85em;">
+                    <li>Booking.com - Santa Monica, San Francisco</li>
+                    <li>Agoda.com - Universal Studios, Disneyland</li>
+                    <li>Trip.com - San Diego</li>
+                </ul>
+                <p style="margin-top: 12px; font-size: 0.9em;"><strong>Total Hotels:</strong> <span class="price-tag">$660.55</span></p>
+            </div>
+        </div>
+
+        <!-- SLIDE 12: Budget -->
+        <div class="slide" id="slide12">
+            <span class="part-badge">MY PART - Budget</span>
+            <h2>💰 Complete Budget</h2>
+            <div class="info-box" style="min-width: 400px;">
                 <div class="budget-grid">
                     <div class="budget-item">
                         <strong>🎢 Activities</strong><br>
                         $514.39
                     </div>
                     <div class="budget-item">
-                        <strong>🏨 Hotels (4 nights)</strong><br>
+                        <strong>🏨 Hotels</strong><br>
                         $660.55
                     </div>
                     <div class="budget-item">
                         <strong>🍽️ Food</strong><br>
-                        $300.00
+                        $60.00
                     </div>
                     <div class="budget-item">
-                        <strong>🚗 Car Rental</strong><br>
+                        <strong>🚗 Car</strong><br>
                         $237.15
+                    </div>
+                    <div class="budget-item">
+                        <strong>⛽ Gas</strong><br>
+                        $80.00
                     </div>
                     <div class="budget-item">
                         <strong>🏥 Insurance</strong><br>
@@ -508,55 +561,58 @@
                         <strong>🍿 Snacks</strong><br>
                         $48.32
                     </div>
+                    <div class="budget-item">
+                        <strong>🌉 SF Stop</strong><br>
+                        $102.00
+                    </div>
                     <div class="budget-item total">
-                        💵 TOTAL BUDGET: $2,060.41
+                        💵 TOTAL: $2,002.41
                     </div>
                 </div>
             </div>
-            <p style="margin-top: 30px; font-size: 1.1em; color: #aaa;">
-                Per Person (2 people): ~$1,030
-            </p>
+            <p style="margin-top: 15px; font-size: 0.85em; color: #aaa;">Per Person: ~$1,001</p>
         </div>
 
-        <!-- Slide 12: Speech Script -->
-        <div class="slide" id="slide12">
-            <h2>🎤 Our Presentation Script</h2>
-            <div class="info-box speech-text">
-                <p>
-                    "Hello everyone! Today we're going to talk about our <span class="highlight">U.S. Road Trip</span> in California. 
-                    We planned a <span class="highlight">5-day adventure</span> from April 13th to 18th, <span class="highlight">2026</span>.<br><br>
-
-                    First, we'll visit <span class="highlight">Universal Studios Hollywood</span> for movie magic. 
-                    Then we'll drive <span class="highlight">82 miles</span> to <span class="highlight">Santa Monica</span> for beach fun and Pacific Park.<br><br>
-
-                    Next stop is the famous <span class="highlight">San Diego Zoo</span> - it's <span class="highlight">135 miles</span> from Santa Monica. 
-                    Finally, we'll end our trip at the magical <span class="highlight">Disneyland</span> in Anaheim!<br><br>
-
-                    Our total budget is <span class="highlight">$2,060.41</span> for two people, including hotels, food, car rental, and all activities. 
-                    The total driving distance is <span class="highlight">300 miles</span>.<br><br>
-
-                    We chose this route because it offers the <span class="highlight">best mix</span> of movies, nature, animals, and Disney magic! 
-                    Thank you for listening!"
-                </p>
-            </div>
-        </div>
-
-        <!-- Slide 13: Thank You -->
+        <!-- SLIDE 13: Script -->
         <div class="slide" id="slide13">
-            <div class="emoji floating" style="font-size: 5em;">🌟</div>
-            <h1>Thank You!</h1>
-            <h2>Any Questions?</h2>
-            <div class="info-box" style="text-align: center; margin-top: 30px;">
-                <p style="font-size: 1.3em;">California Dreaming... 🌴☀️</p>
-                <p style="margin-top: 20px; color: #aaa;">
-                    Total: $2,060.41 | April 13-18, 2026 | 300 Miles
+            <h2>🎤 Presentation Script</h2>
+            <div class="info-box speech-text">
+                <p style="font-size: 0.9em;">
+                    <strong style="color: #e94560;">Friend:</strong> "Hello! We're going on a <span class="highlight">708-mile road trip</span> in April 2026!"<br><br>
+
+                    <strong style="color: #e94560;">You:</strong> "I'll present <span class="highlight">Stops 1, 3, 5</span> and <span class="highlight">budget</span>."<br><br>
+
+                    <strong style="color: #e94560;">Friend:</strong> "I'll cover the route, car, stops 2 & 4, snacks, and hotels."<br><br>
+
+                    <strong style="color: #e94560;">Together:</strong> "Total: <span class="highlight">$2,002.41</span> for 6 amazing days!"
                 </p>
             </div>
         </div>
+
+        <!-- SLIDE 14: Conclusion -->
+        <div class="slide" id="slide14">
+            <span class="part-badge">FRIEND'S PART - Conclusion</span>
+            <div class="emoji floating" style="font-size: 3.5em;">🌟</div>
+            <h1>Thank You!</h1>
+            <h2>California Road Trip 2026</h2>
+            <div class="two-images">
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/highway1roadtrip.com/b5ecab2283fcbc18ef3e77fd6f6ccbd97d869e70.jpg" alt="Highway 1 Sunset">
+                </div>
+                <div class="image-container">
+                    <img src="https://kimi-web-img.moonshot.cn/img/www.sftodo.com/ef7f2bf843cc4b3258de97f5c6f617164ceb82a2.jpg" alt="SF Cable Car">
+                </div>
+            </div>
+            <div class="info-box" style="text-align: center;">
+                <p style="font-size: 1em;">🌴 708 Miles | 6 Days | 5 Stops | $2,002.41 🌉</p>
+                <p style="margin-top: 8px; color: #aaa; font-size: 0.85em;">See you in California!</p>
+            </div>
+        </div>
+
     </div>
 
     <div class="slide-counter">
-        <span id="currentSlide">1</span> / <span id="totalSlides">13</span>
+        <span id="currentSlide">1</span> / <span id="totalSlides">14</span>
     </div>
 
     <div class="navigation">
@@ -566,7 +622,7 @@
 
     <script>
         let currentSlide = 1;
-        const totalSlides = 13;
+        const totalSlides = 14;
 
         function updateSlide() {
             for (let i = 1; i <= totalSlides; i++) {
